@@ -1,0 +1,17 @@
+[Desc]
+Version="${PROJECT_VERSION}"
+Author="${PROJECT_AUTHOR}"
+Title="${PROJECT_DESCRIPTION}"
+Description="${PROJECT_LONG_DESCRIPTION}"
+Date="${PROJECT_BUILD_DATE}"
+AuthorURL=""
+
+[Main]
+UpdateServer=""
+SaveFile=""
+ID="iterrorbilly.frontiersghost"
+IncludeDirCount=0
+DependsCount=0
+DLLFile="${PROJECT_NAME}.dll"
+CodeFile=""
+ConfigSchemaFile="config_schema.json"

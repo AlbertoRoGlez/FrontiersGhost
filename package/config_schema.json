@@ -1,0 +1,109 @@
+{
+  "IniFile": "config.ini",
+  "Groups": [
+    {
+      "Name": "Main",
+      "DisplayName": "Connection",
+      "Elements": [
+        {
+          "Name": "Mode",
+          "DisplayName": "Mode",
+          "Description": [
+            "Steam (recommended): automatically connects to your Steam friends",
+            "who are playing Sonic Frontiers with this mod. No IPs or ports needed.",
+            "Host / Client: direct connection by IP (needs port forwarding or a VPN)."
+          ],
+          "Type": "ModeType",
+          "DefaultValue": "Steam"
+        },
+        {
+          "Name": "HostIp1",
+          "DisplayName": "Host IP (1st number)",
+          "Description": [
+            "Client mode only (not needed in Steam mode): the host's IP, one number per box.",
+            "Example: for 100.64.12.7 enter 100, 64, 12 and 7.",
+            "Your name is taken from your Steam profile automatically."
+          ],
+          "Type": "int",
+          "DefaultValue": 0,
+          "MinValue": 0,
+          "MaxValue": 255
+        },
+        {
+          "Name": "HostIp2",
+          "DisplayName": "Host IP (2nd number)",
+          "Description": [ "Clients only: second number of the host's IP." ],
+          "Type": "int",
+          "DefaultValue": 0,
+          "MinValue": 0,
+          "MaxValue": 255
+        },
+        {
+          "Name": "HostIp3",
+          "DisplayName": "Host IP (3rd number)",
+          "Description": [ "Clients only: third number of the host's IP." ],
+          "Type": "int",
+          "DefaultValue": 0,
+          "MinValue": 0,
+          "MaxValue": 255
+        },
+        {
+          "Name": "HostIp4",
+          "DisplayName": "Host IP (4th number)",
+          "Description": [ "Clients only: fourth number of the host's IP." ],
+          "Type": "int",
+          "DefaultValue": 0,
+          "MinValue": 0,
+          "MaxValue": 255
+        },
+        {
+          "Name": "Port",
+          "DisplayName": "UDP port",
+          "Description": [ "Must be the same for everyone. The host must allow it through the firewall/router." ],
+          "Type": "int",
+          "DefaultValue": 27420,
+          "MinValue": 1024,
+          "MaxValue": 65535
+        },
+        {
+          "Name": "SendRate",
+          "DisplayName": "Updates per second",
+          "Description": [ "How often your position is sent. 30 is smooth; lower it on a slow connection." ],
+          "Type": "int",
+          "DefaultValue": 30,
+          "MinValue": 5,
+          "MaxValue": 60
+        },
+        {
+          "Name": "GhostStyle",
+          "DisplayName": "Ghost look",
+          "Description": [ "How other players' ghosts look on your screen." ],
+          "Type": "GhostStyleType",
+          "DefaultValue": "Sonic"
+        },
+        {
+          "Name": "EchoTest",
+          "DisplayName": "Echo test (solo)",
+          "Description": [
+            "Shows a ghost of yourself following 1 second behind you.",
+            "Use it to check the mod works before playing with a friend."
+          ],
+          "Type": "bool",
+          "DefaultValue": false
+        }
+      ]
+    }
+  ],
+  "Enums": {
+    "ModeType": [
+      { "DisplayName": "Steam friends", "Value": "Steam", "Description": [ "Connect to Steam friends playing Sonic Frontiers, through Steam's servers." ] },
+      { "DisplayName": "Host", "Value": "Host", "Description": [ "Friends connect to you." ] },
+      { "DisplayName": "Client", "Value": "Client", "Description": [ "Connect to a friend who is hosting." ] },
+      { "DisplayName": "Off", "Value": "Off", "Description": [ "Disable networking." ] }
+    ],
+    "GhostStyleType": [
+      { "DisplayName": "Normal Sonic", "Value": "Sonic", "Description": [ "Ghosts look like regular Sonic." ] },
+      { "DisplayName": "Blue aura", "Value": "Aura", "Description": [ "Ghosts use the glowing blue boost-aura look." ] }
+    ]
+  }
+}
